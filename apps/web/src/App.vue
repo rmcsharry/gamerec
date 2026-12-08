@@ -44,14 +44,18 @@ onMounted(loadGreeting);
 </script>
 
 <template>
-  <main>
-    <div aria-live="polite" :aria-busy="loading">
-      <p v-if="loading" role="status">Loading…</p>
-      <template v-else-if="failed">
-        <p role="alert">We couldn’t load the greeting. Please try again.</p>
-        <button type="button" @click="loadGreeting">Try again</button>
-      </template>
-      <h1 v-else>hello {{ name }}</h1>
-    </div>
-  </main>
+  <ion-app>
+    <ion-content :fullscreen="true">
+      <main>
+        <div aria-live="polite" :aria-busy="loading">
+          <p v-if="loading" role="status">Loading…</p>
+          <template v-else-if="failed">
+            <p role="alert">We couldn’t load the greeting. Please try again.</p>
+            <button type="button" @click="loadGreeting">Try again</button>
+          </template>
+          <h1 v-else>hello {{ name }}</h1>
+        </div>
+      </main>
+    </ion-content>
+  </ion-app>
 </template>

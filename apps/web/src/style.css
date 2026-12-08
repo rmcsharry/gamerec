@@ -1,7 +1,8 @@
 :root {
-  font-family: Inter, system-ui, sans-serif;
-  color: #173c34;
-  background: #f6f8f4;
+  --ion-font-family: Inter, system-ui, sans-serif;
+  --ion-color-primary: #218568;
+  --ion-background-color: #f6f8f4;
+  --ion-text-color: #173c34;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -11,7 +12,7 @@ body {
   margin: 0;
 }
 main {
-  min-height: 100svh;
+  min-height: 100%;
   display: grid;
   place-items: center;
   padding: 1.5rem;

@@ -34,7 +34,7 @@ pnpm build
 ## Layout
 
 - `apps/api`: Fastify greeting endpoint and its tests.
-- `apps/web`: Vue landing page calling the Fastify API.
+- `apps/web`: Ionic Vue app calling the Fastify API, wrapped for Android and iOS with Capacitor.
 - `packages/*`: workspace glob reserved for genuinely shared packages; none yet.
 - `docs`: documentation index, architecture decisions, and setup recommendations.
 

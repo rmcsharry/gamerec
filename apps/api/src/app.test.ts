@@ -1,7 +1,11 @@
-import { afterEach, describe, expect, test } from "vitest";
+import { afterEach, beforeEach, describe, expect, test } from "vitest";
 import { buildApp } from "./app.js";
 
-const app = buildApp();
+let app: ReturnType<typeof buildApp>;
+
+beforeEach(() => {
+  app = buildApp();
+});
 
 afterEach(async () => {
   await app.close();

@@ -12,6 +12,8 @@ export default tseslint.config(
       "**/.encore/**",
       "**/encore.gen/**",
       "**/coverage/**",
+      "apps/web/android/**",
+      "apps/web/ios/**",
     ],
   },
   js.configs.recommended,
