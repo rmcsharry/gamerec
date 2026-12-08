@@ -1,0 +1,9 @@
+pre-commit:
+  parallel: true
+  commands:
+    lint:
+      run: pnpm lint
+    formatting:
+      run: pnpm format:check
+    types:
+      run: pnpm typecheck
